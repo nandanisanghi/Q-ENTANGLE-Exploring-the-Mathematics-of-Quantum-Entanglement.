@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+backend/data/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Env / local
+.env
+*.log
+.DS_Store
