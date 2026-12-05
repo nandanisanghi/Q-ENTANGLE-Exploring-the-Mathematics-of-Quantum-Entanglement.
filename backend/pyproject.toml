@@ -1,0 +1,31 @@
+[project]
+name = "q-entangle-backend"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Q-ENTANGLE: computational discovery and classification of multipartite entanglement"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::UserWarning", "ignore::DeprecationWarning"]
+markers = ["slow: long-running scientific checks"]
+
+[tool.ruff]
+line-length = 200
+target-version = "py311"
+extend-exclude = ["migrations/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "BLE"]
+ignore = ["E741", "B008", "E731", "BLE001"]  # BLE001: optional-dependency guards are intentional
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B", "BLE"]
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
+warn_unused_ignores = false
+check_untyped_defs = false
+disallow_untyped_defs = false
+exclude = ["migrations/", "tests/"]

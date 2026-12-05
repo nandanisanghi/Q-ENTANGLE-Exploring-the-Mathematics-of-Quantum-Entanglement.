@@ -1,0 +1,4 @@
+# Optional independent libraries used by the verification / tensor-network layers.
+# The application detects them at runtime and reports their absence instead of failing.
+qutip>=5.0
+quimb>=1.8

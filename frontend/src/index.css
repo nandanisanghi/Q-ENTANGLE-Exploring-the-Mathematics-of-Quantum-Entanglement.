@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --color-lab-950: #050914;
+  --color-lab-900: #0a1022;
+  --color-lab-850: #0e1630;
+  --color-lab-800: #131d3d;
+  --color-lab-700: #1c2a52;
+  --color-lab-600: #2a3b6b;
+  --color-ink: #e6ecff;
+  --color-muted: #8b98c2;
+  --color-cyan: #22d3ee;
+  --color-violet: #a78bfa;
+  --color-ok: #34d399;
+  --color-warn: #fbbf24;
+  --color-bad: #f87171;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, monospace;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(167, 139, 250, 0.08), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(34, 211, 238, 0.06), transparent 60%),
+    var(--color-lab-950);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-lab-700);
+  border-radius: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.katex {
+  font-size: 1.05em;
+}
+
+.grid-bg {
+  background-image: linear-gradient(rgba(42, 59, 107, 0.18) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(42, 59, 107, 0.18) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.react-flow__attribution {
+  display: none;
+}
